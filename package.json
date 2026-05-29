@@ -1,0 +1,12 @@
+﻿{
+  "name": "ai-agent-wallet",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Give an AI agent a USDC wallet on Base via Coinbase CDP. Receive, balance, send, withdraw.",
+  "bin": { "agent-wallet": "src/wallet.mjs" },
+  "dependencies": {
+    "@coinbase/cdp-sdk": "^1.51.0",
+    "dotenv": "^16.4.5"
+  },
+  "license": "MIT"
+}
